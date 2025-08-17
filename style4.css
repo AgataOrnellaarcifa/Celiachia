@@ -1,0 +1,861 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+  
+    
+}
+
+html, body {
+    height: 100%;
+    font-family: "Abhaya Libre", serif;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.2;
+    background: #fff;
+    color: #1e1e1e;
+    line-height: 1.4;
+  }
+ 
+.container-locali {
+    max-width: 1300px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 1rem; /* Per respiro laterale su schermi piccoli */
+    box-sizing: border-box;
+  } 
+
+  .immagini-container {
+    display: flex;
+    justify-content: flex-start;
+    gap: 15px; /* spazio tra le immagini */
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.immagini-container img {
+    width: 32px; /* dimensione immagine */
+    height: auto;
+    border-radius: 8px; /* angoli arrotondati */
+    transition: transform 0.3s;
+}
+.immagini-container img:hover {
+    transform: scale(1.1);
+} 
+
+header{
+    background: white;
+    padding: 1rem;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    margin-right: 15px;
+    
+}
+
+nav {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap; /* evita overflow su schermi piccoli */
+    
+  }
+
+  nav a{
+    color: black;
+    text-decoration: none;
+    font-size: 0.9rem;
+    position: relative;
+    transition: color 0.3 ease; 
+
+}
+
+nav a::after{
+    content: ''; 
+    position: absolute;
+    width: 0px;
+    height: 2px;
+    bottom: -1px;
+    left:0px;
+    background-color: black;
+    transition: width 0.3 ease;
+}
+
+nav a:hover{
+    color: black;
+
+}
+
+nav a:hover::after{
+    width: 100%;
+
+}
+nav a.gold {
+    color: #806000;
+  }
+
+main {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 1rem;
+  } 
+  
+.container-duepistacchi {
+    max-width: 100%;
+    color: black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    border: none;
+    outline: none;
+    margin-top: 2rem;
+    gap:1rem;
+}
+
+.titolo-duepistacchi{
+  font-size:30px;
+}
+
+.bottom-duepistacchi {
+    display: flex;
+    justify-content: space-around;
+    margin-right: 30px;
+    font-family: "Abhaya Libre", serif;
+    border: none;
+    outline: none;
+    margin-left: 0px;
+    color: black;
+    text-decoration: none;
+    font-size: 25px;
+    
+}  
+
+.celiachia-hero {
+    width: 100%;
+    margin-top: 5rem;
+}
+
+
+footer {
+    background-color: #1a1a1a;
+    display: flex;
+    padding: 80px 120px;
+    justify-content: space-between;
+    align-items: flex-start;
+    align-self: stretch;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+    margin-top: 100px;
+  }
+  
+  .logo-footer {
+    color: #fff;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-decoration: none;
+  }
+  
+  .content-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+
+  }
+  
+  .content-footer a {
+    color: #fff;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-decoration: none;
+  }
+  
+  .content-footer a:hover {
+    color: #ec9a1e;
+    transition: color 0.3s ease;
+  }
+  
+  .content-footer p {
+    color: #fff;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+  }
+
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 1001;
+    position: relative;
+    
+
+  }
+  
+  .hamburger span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background: black;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+
+  }
+  
+  /* Effetto X */
+  .hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+  .hamburger.active span:nth-child(2) {
+    opacity: 0;
+  }
+  .hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+  }
+  
+.separator{
+    border: none;
+    height: 2px;
+    background-color: #806000;
+    width: 100%;
+    margin: 0;
+    margin-top: 80px;
+
+}
+
+.section-descrizione-locali {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    width: 100%;
+    position: relative;
+    font-family: "Nunito", sans-serif;
+    margin : 3rem 1;
+    margin-top: 120px;
+    font-size: 20px;
+    }
+
+.section-descrizione-locali .profilo-one {
+  width: 720px;
+  height: 400px;
+  object-fit: cover; /* Mantiene il ritaglio proporzionato */
+  margin-left: 20px; /* Spazio tra testo e immagine */
+}
+
+.text-sinistra{
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  max-width: 700px; /* larghezza massima */
+  font-family: "Abhaya Libre", serif;
+  font-size: 24px;
+  margin-top:80px;
+  text-indent: 70px;
+  line-height: 1.3;
+}
+
+.paragraph-one{
+  margin-top: 30px;
+}
+
+.contenitore-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.immagini-sinistra {
+  display: flex;
+  gap: 40px; /* Spazio tra le immagini */
+}
+
+.immagini-sinistra img {
+  display: flex;
+  width: 330px;
+  height: 400px;
+  object-fit: cover;
+ 
+}
+
+.contenitore-menu{
+  margin-top: 160px;
+}
+
+.descrizione{
+  font-family: "Nunito", sans-serif;
+}
+
+.testo-destra { /* è il paragrafo con la parola menu */
+  font-family:  "Nunito", sans-serif;
+  font-family: 20px;
+  margin-left: auto
+}
+
+.text-second {
+  font-family: "Abhaya Libre", "serif";
+  font-size: 24px;
+  width: 100%;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-left: auto; /* sposta tutto a destra */
+  max-width: 700px; /* larghezza massima */
+  margin-top: 60px;
+  line-height: 1.3; 
+  text-indent: 70px;
+
+}
+
+.text-second-two {
+  font-family: "Abhaya Libre", "serif";
+  font-size: 24px;
+  width: 100%;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-left: auto; /* sposta tutto a destra */
+  max-width: 650px; /* larghezza massima */
+  margin-top: 60px;
+  line-height: 1.6; 
+  text-indent: 70px;}
+
+
+.font-second-two ul {
+    list-style-position: inside;
+    padding-left: 0;
+    margin-left: 0;
+  }
+
+.text-second {
+  display: flex;
+  justify-content: flex-end; /* Sposta tutto a destra */
+}
+
+
+.info-base {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 2rem 1rem;
+  font-family: "Nunito", sans-serif;
+  flex-wrap: wrap;
+  margin-top: 80px;
+}
+
+.info-titolo {
+  flex: 1;
+  min-width: 200px;
+  color: #888;
+  font-size: 20px;
+}
+
+.info-dettagli {
+
+  margin-right: 144px;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  text-align: left;
+}
+
+.info-riga {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.etichetta {
+  width: 120px;
+  font-weight: 500;
+  color: #806000; /* oro */
+}
+
+.valore {
+  flex: 1;
+  color: #000;
+  font-family: "Nunito", sans-serif;
+  font-size: 16px;
+}
+
+.valore a {
+  color: black;
+  text-decoration: underline;
+  font-family: "Abhaya Libre", "serif"
+}
+
+.orari div {
+  margin-bottom: 4px;
+}
+
+
+.info-base-aggiuntive {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 2rem 1rem;
+  font-family: "Nunito", sans-serif;
+  flex-wrap: wrap;
+  margin-top: 80px;
+}
+
+.info-titolo-aggiuntive {
+  flex: 1;
+  min-width: 200px;
+  color: #888;
+  font-size: 20px;
+}
+
+.text-la-t {
+  margin-top: 20px;
+}
+
+.info-dettagli-aggiuntive {
+  margin-left: auto; /* ⬅️ Spinge tutto a destra */
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  text-align: left;
+}
+
+.info-riga-aggiuntive {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.etichetta-aggiuntive {
+  width: 120px;
+  font-weight: 500;
+  color: #806000; /* oro */
+}
+
+.valore-aggiuntive {
+  flex: 1;
+  color: #000;
+  max-width: 400px;;
+}
+
+
+.hamburger {
+    
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 1001;
+  position: absolute;
+  right: 2rem;
+
+}
+
+.hamburger span {
+  display: block;
+  width: 35px;
+  height: 3px;
+  background: black;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+
+}
+
+/* Effetto X */
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+
+.info-riga {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  font-family: Arial, sans-serif;
+}
+
+.info-riga .etichetta {
+  color: #806000; /* colore oro */
+  min-width: 70px; /* fissa la larghezza della colonna "Orari" */
+}
+
+.info-riga .valore .orari {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 0.5rem 2rem; /* spazio verticale e orizzontale */
+  font-size: 1.1rem;
+}
+
+.info-riga .valore .orari div {
+  display: contents; /* permette di trattare strong + testo come celle */
+  font-family: "Nunito", sans-serif;
+  
+  font-size : 16px;
+}
+
+.
+
+.info-riga .valore .orari strong {
+  font-family: "Nunito", sans-serif;
+  font-size : 16px;
+
+}
+
+
+@media screen and (max-width: 1024px) {
+
+  .container-locali{
+    padding: 80px;
+  }
+
+.section-descrizione-locali .profilo-one {
+    width: 520px;
+    height: 300px;
+    object-fit: cover; /* Mantiene il ritaglio proporzionato */
+    margin-left: 20px; /* Spazio tra testo e immagine */
+  }
+
+  .text-second-two {
+    font-family: "Abhaya Libre", serif;
+    font-size: 22px;
+    width: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin: 0; /* nessun margine automatico */
+    max-width: 700px;
+    margin-top: 80px;
+    line-height: 1.3; 
+    text-align: left;
+    justify-content: flex-start;
+    text-indent: 0; /* niente rientro */
+    margin-left: 20px;
+  }
+
+  .titolo-duepistacchi{
+    font-size:24px;
+  }
+  
+  .bottom-duepistacchi {
+    font-size: 20px;}
+
+  .text-sinistra {
+    font-size: 22px;
+  }
+
+ 
+
+  .info-base,
+  .info-base-aggiuntive {
+    flex-direction: column;
+    padding: 1rem;
+    margin-top: 40px;
+  }
+
+  .info-dettagli,
+  .info-dettagli-aggiuntive {
+    max-width: 100%;
+    margin-left: 0;
+    margin-top: 60px;
+  }
+  
+  
+
+.hamburger {
+  display: flex;
+  position: absolute;
+  right: 70px;
+}
+
+
+
+nav {
+  position: absolute;
+  top: 70px;
+  right: 0;
+  background: white;
+  display: none;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+  width: 200px;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  z-index: 1000;
+}
+
+nav.active {
+  display: flex;
+}
+
+
+nav {
+  justify-content: flex-start;
+  gap: 1rem;
+}
+
+}
+
+.content-footer{
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+@media screen and (max-width: 768px) {
+
+  .font-second{
+    text-align : center;
+  }
+
+  .text-second-two{
+    font-size: 20px;
+    max-width: 450px;
+    margin-top: 60px;
+  }
+
+  .container-locali{
+    padding: 60px;
+    
+  }
+
+  .titolo-duepistacchi{
+    font-size:22px;
+  }
+
+  .bottom-duepistacchi {
+    font-size: 18px;}
+
+    .text-sinistra {
+      font-size: 20px;
+    }
+  
+  /* Centra tutto di default */
+  .text-second,
+  .text-sinistra {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 0 auto;
+  }
+
+  .section-descrizione-locali {
+    flex-direction: column;
+    align-items: flex-start; /* centra immagini e testo */
+    margin-top: 60px;
+
+  }
+
+  .section-descrizione-locali p{
+    flex-direction: left;
+    align-items: center; /* centra immagini e testo */
+    
+
+  }
+
+  
+  .immagini-sinistra {
+    display: flex;
+    gap: 40px; /* Spazio tra le immagini */
+  }
+  
+  .immagini-sinistra img {
+    display: flex;
+    width: 175px;
+    height: 200px;
+    object-fit: cover;
+   
+  }
+
+  .section-descrizione-locali .profilo-one {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    margin-left: 0;
+    
+    margin-top: 40px;
+    
+  }
+
+  .section-descrizione-locali {
+    text-align: left;
+  }
+
+  .text-sinistra,
+  .text-second {
+    text-indent: 0;
+    max-width: 90%;
+    margin-top: 80px;
+    text-align: center; /* testo centrato */
+    
+  }
+  .descrizione {
+    text-align: left;
+    max-width: 700px; /* larghezza massima della colonna */
+    margin-left: 0;
+  }
+
+
+  .info-base {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .info-dettagli {
+    margin-right: 0;
+   
+  }
+
+  /* Mantieni a sinistra solo questi due blocchi */
+  .info-base-aggiuntive,
+  .info-dettagli-aggiuntive {
+    justify-content: flex-start;
+    text-align: left;
+    margin-left: 0;
+    width: 100%;
+  }
+
+  /* Riduci immagini e gap per mobile */
+  .immagini-container {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .immagini-container img {
+    width: 24px;
+  }
+
+  header {
+    flex-direction: start;
+    gap: 10px;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .bottom-duepistacchi {
+    flex-direction: column;
+    gap: 10px;
+    margin: 0 auto;
+  }
+}
+
+@media screen and (max-width: 425px) {
+
+  header{
+    margin: 0px;
+    padding: 0px;
+  }
+
+  main{
+    padding: 0px;
+  }
+  .container-locali {
+    padding: 40px;
+  }
+
+  .titolo-duepistacchi{
+    font-size:20px;
+  }
+
+  .bottom-duepistacchi {
+    font-size: 16px;}
+
+    .text-sinistra {
+      font-size: 18px;
+      text-align: left;
+    }
+
+  .font-second{
+    font-size: 18px;
+    text-align: left;
+  }  
+  
+  /* Contenitore menu in colonna */
+  .contenitore-menu {
+    flex-direction: column;
+    align-items: center; /* centra tutto in colonna */
+    gap: 20px; /* spazio verticale */
+    margin-top: 60px; /* meno spazio rispetto al desktop */
+  }
+
+  /* Immagini al centro con gap di 20px */
+  .immagini-sinistra {
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* evita overflow */
+  }
+
+  .immagini-sinistra img {
+    width: 150px;
+    height: auto;
+  }
+
+  .testo-destra {
+    margin: 0 auto;
+    text-align: left;
+    margin-top: 0px;
+  }
+
+  .text-second-two{
+    font-size: 14px;
+    max-width: 350px;
+    margin-top: 60px;
+  }
+
+  .contenitore-menu{
+    gap:40px;
+  }
+
+  .hamburger span {
+    width: 20px;  /* larghezza linea */
+    height: 2.5px; /* spessore più sottile */
+  }
+
+  .valore-aggiuntive {
+    font-size: 16px;
+  }
+
+  .Descrizione{
+    font-size: 16px;
+  }
+
+  .valore{
+    font-size: 14px;
+  }
+
+  .etichetta {
+    width: 100px;
+    font-weight: 500;
+    color: #806000; /* oro */
+  }
+
+  .footer{
+    margin-top:40px;
+    padding: 0px;
+  }
+
+}

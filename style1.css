@@ -1,0 +1,1415 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+  
+    
+}
+
+html, body {
+    height: 100%;
+    font-family: "Abhaya Libre", serif;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.3;
+    background: #fff;
+    color: #1e1e1e;
+  }
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 1rem; 
+    box-sizing: border-box;
+  } 
+
+
+
+
+header{
+    background: white;
+    padding: 1rem 1rem;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    flex-wrap: wrap;
+
+    position: relative;
+    
+}
+
+nav {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap; 
+    
+  }
+
+
+nav a{
+    color: black;
+    text-decoration: none;
+    margin-left: 2rem;
+    font-size: 0.9rem;
+    position: relative;
+    transition: color 0.3 ease; 
+
+}
+
+nav a::after{
+    content: ''; 
+    position: absolute;
+    width: 0px;
+    height: 2px;
+    bottom: -1px;
+    left:0px;
+    background-color: black;
+    transition: width 0.3 ease;
+}
+
+nav a:hover{
+    color: black;
+
+}
+
+nav a:hover::after{
+    width: 100%;
+
+}
+nav a.gold {
+    color: #806000;
+  }
+
+main {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }  
+  
+
+.text-img img {
+    width:100%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.text-img {
+    display: flex;
+    
+    gap: 2rem;
+    padding: 2rem 1rem;
+    
+}
+.text-img .image-leg {
+    height: 240px;
+    width: 100%;
+    max-width: 480px;
+  }
+
+.hero .gold p{
+    color:#806000;
+    
+   
+}
+
+.gold-tre{
+  color:black;
+}
+
+
+
+
+.text-li{
+    line-height: 0.9;    
+}
+
+
+.text-img .image-leg{
+    height: 240px;
+    width: 480px;
+    margin-bottom: 30px;
+    
+  }
+.text-img .image-people{
+    height: 400px;
+    width: 100%;
+    width: 680px;
+    margin-left: 0;
+  }
+
+.hero .text-img p{
+    font-size: 2rem;
+    margin: 1rem 0;
+}
+.hero .text-img .text-prime{
+    margin-top: 1rem;
+    
+}
+
+a .text {
+ 
+    color: black;
+    text-decoration-style: solid;
+    margin-top: 12px;
+}
+
+
+.text-second {
+
+    width: 100%;
+    padding: 0 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-left: auto;
+    max-width: 700px; 
+    margin-top: 40px;
+    margin-bottom: 80px;
+    line-height: 1.2; 
+
+    
+    }
+
+.text-second .text-la {
+    font-size: 24px;
+    margin-top: 40px;
+    text-indent: 70px;
+    text-align: left;
+}
+.section-card {
+    margin-top: 160px;
+    width: 100%;
+    
+
+    
+    
+}
+.text-titolo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+   
+   
+}
+
+.illustrator h2, .illustrator p {
+    margin: 0;
+    padding: 0;
+    font-size: 18px;
+    
+}
+
+.grid {
+    
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 56px;
+    margin-top: 100px;
+    position: relative;
+}
+
+.grid .item  {
+    height: 410px;
+    width: 360px;
+    object-fit: cover;
+    margin:auto;
+    border: 1px solid #806000; 
+    padding: 10px; 
+    text-align: center;
+    position: relative;
+
+}
+
+.grid .item .sfondo{
+  z-index: 1;
+  width: 59%;
+  height: 60%;
+  margin-top:50px;
+}
+
+.grid .item .icona{
+  position: absolute;
+  left: 50%;
+  top: 35%;
+  transform: translate( -50%, -50%);
+  width: 90px;
+  height: auto;
+  z-index: 2;
+
+}
+
+
+.grid .item  img{
+    height: 260px;
+    width: 200px;
+    object-fit: cover;
+    margin-top: 33px;
+
+}
+
+.section-leggi {
+    padding-top: 120px; /* nell'esempio c'è questo padding perché la testata ha position:fixed */
+    max-width: 100%
+  
+}
+
+  
+.text-titolo .gold p{
+    color:#806000;
+    ;
+    
+
+}
+
+.image-a{
+    height: 400px;
+    width: 320px;
+    left: 0;
+
+}
+.image-b{
+    height: 400px;
+    width: 320px;
+  
+    left: 100px; /
+    margin-left: 40px; 
+  }
+
+.image-container {
+    padding-top: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+
+  }
+  
+.image {
+    position: absolute;
+    bottom: 0;
+  }
+.titolo-m{
+    color:black;
+}  
+
+
+ 
+
+footer {
+    background-color: #1a1a1a;
+    display: flex;
+    padding: 80px 120px;
+    justify-content: space-between;
+    align-items: flex-start;
+    align-self: stretch;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+    margin-top: 140px;
+  }
+  
+  .logo-footer {
+    color: #fff;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-decoration: none;
+  }
+  
+  .content-footer {
+    margin: 0 auto;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+
+  }
+  
+  .content-footer a {
+    color: #fff;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-decoration: none;
+  }
+  
+  .content-footer a:hover {
+    color: #ec9a1e;
+    transition: color 0.3s ease;
+  }
+  
+  .content-footer p {
+    color: #fff;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+  }
+
+  .hamburger {
+    
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 1001;
+    position: absolute;
+    right: 2rem;
+
+  }
+  
+  .hamburger span {
+    display: block;
+    width: 35px;
+    height: 3px;
+    background: black;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+
+  }
+  
+  /* Effetto X */
+  .hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+  .hamburger.active span:nth-child(2) {
+    opacity: 0;
+  }
+  .hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+  }
+  
+
+  
+
+  @media (max-width: 1024px) {
+
+    .container{
+      padding: 80px;
+    }
+    header {
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 1rem 2rem;
+      gap: 1rem;
+      margin: 0;
+    }
+
+    .hamburger {
+      display: flex;
+      position: absolute;
+      right: 40px;
+      margin: 0;
+    }
+
+   
+  
+    nav {
+      position: absolute;
+      top: 70px;
+      right: 0;
+      background: white;
+      display: none;
+      flex-direction: column;
+      gap: 1rem;
+      padding: 1rem;
+      width: 200px;
+      border: 1px solid #ddd;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      z-index: 1000;
+    }
+  
+    nav.active {
+      display: flex;
+    }
+  
+  
+    nav {
+      justify-content: flex-start;
+      gap: 1rem;
+    }
+
+ 
+    
+  
+    nav.active {
+      display: flex;
+    }
+
+    
+
+    .text-li {
+      text-align: left;
+    }
+  
+    .text-li p {
+      justify-content: center;
+
+    }
+  
+  
+    .text-img {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+    align-items: flex-start; /* allinea in alto */
+    gap: 36px;
+    
+    }
+    
+    .text-img .image-leg,
+    .text-img {
+    max-width: 100%;
+    min-height: 100px;
+    
+  }
+  
+  .text-li{
+    max-width: 440px;
+    
+  }
+
+  .image-people{
+
+      max-width: 440px;
+      width: 100%;
+      height: auto;
+      margin: 0 auto;
+      display: block;
+    }
+    
+
+  .text-second {
+    margin: 0 auto;
+    max-width: 700px;
+    padding: 0 1rem;
+    text-align: center;
+    
+
+  }
+
+  .text-container-second{
+    text-align: center;
+    margin-top: 40px;
+  }
+  .text-la{
+    font:1rem;
+    line-height: 1.6;
+    text-align: center;
+  }
+  
+  
+  .grid {
+      grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+      gap: 2rem;
+    }
+
+  .grid .item{
+      width: 100%;
+      max-width: 100%;
+    }
+
+  .grid .item img {
+    width: 80%;
+    object-fit: cover;
+
+
+  }  
+
+
+   .image-container {
+      display: flex;
+      align-items: center;
+      gap:0;
+      margin-left: 10px;
+     
+    }
+    .image-a,
+    .image-b {
+      width: 50%;
+      max-width: 260px;
+      height: auto;
+     
+    }
+
+    .content-footer {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 2rem; 
+      
+  
+  }
+}
+  
+  @media (max-width: 768px) {
+
+    header {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 1.5rem;
+    }
+
+    .section-card .text-titolo .titolo-m{
+      font-size: 22px;
+      
+    }
+
+    .section-leggi .text-titolo .titolo-m{
+      font-size: 22px;
+      
+    }
+
+
+
+    .container{
+      padding:60px;
+    }
+    .text-li {
+      text-align: center;
+      margin: 0 auto;
+    }
+
+    .image-container{
+      text-align: center;
+    }
+
+    .image-a{
+      width: 200px;
+      height: 200px;
+    }
+    .image-b{
+      width: 200px;
+      height: 200px;
+    }
+  }
+
+  @media (max-width: 425px) {
+
+    .container {
+      padding: 40px;
+    }
+
+    .header {
+      flex-direction: column;
+      align-items: flex-start;
+      
+    }
+
+    .hero .text-img .text-li p{
+      font-size: 24px;
+    }
+
+    .text-second .text-la {
+      font-size: 16px;
+    } 
+
+    .section-card {
+      margin-top: 80px;
+    }
+
+  
+
+    .section-card .text-titolo .titolo-m{
+      font-size: 20px;
+      
+    }
+    .section-leggi .text-titolo .titolo-m{
+      font-size: 20px;
+     
+    }
+
+    .text-titolo {
+      flex-direction: column;
+      align-items: flex-start; /* oppure center se vuoi centrare */
+      gap: 0.5rem;
+    }
+  
+    .text-titolo .titolo-m {
+      font-size: 1.2rem;
+      text-align: left;
+    }
+  
+    .text-titolo .gold {
+      font-size: 1rem;
+      text-align: left;
+    }
+
+
+
+    .image-people{
+      max-width: 250px;
+      width: 20%;
+      height: auto;
+      margin: 0 auto;
+      display: block;
+    }
+
+    .grid {
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2rem;
+    }
+
+  .grid .item{
+      width: 100%;
+      max-width: 100%;
+    }
+
+  .grid .item img {
+    width: 80%;
+    object-fit: cover;
+
+
+  } 
+  .text-titolo{
+    margin: 0 ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+
+  } 
+
+  .text-titolo .titolo-m,
+  .text-titolo .gold {
+    flex: 1; /* occupano spazio */
+  }
+  .text-titolo .titolo-m {
+    font-size: 10px;
+    display: left;
+  } 
+
+  .text-titolo .gold {
+    text-align: right;
+    margin-top: 20px;
+  }
+
+  .image-container{
+    display:flex;
+    justify-content: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+
+  .image-a, .image-b {
+    width: 80%;
+    max-width: 200px;
+    height: auto;
+    margin:0;
+    
+
+  }
+
+  .hamburger{
+    right:0;
+  }
+}
+
+
+  
+
+  /* pagina celiachia*/
+
+ .celiachia-hero .titolo-celiachia{
+  margin-top: 60px;
+ } 
+
+.container-celiachia {
+    max-width: 1300px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 1rem; /* Per respiro laterale su schermi piccoli */
+    box-sizing: border-box;
+  } 
+
+.celiachia-hero {
+    width: 100%;
+    margin-top: 5rem;
+}
+
+.hero{
+    margin-top: 5rem;
+}
+
+.text-titolo .titolo-m {
+    font-size: 27px;
+}
+
+.titolo-celiachia {
+    
+    font-size: 30px;
+
+}
+
+.container-bottom {
+    max-width: 100%;
+    color: black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    float: left;
+    border: none;
+    outline: none;
+    margin-top: 2rem;
+    gap:1rem;
+    font-size: 25px;
+}
+
+.bottom {
+    margin-right: 10px;
+    font-family: "Abhaya Libre", serif;
+    border: none;
+    outline: none;
+    margin-left: 0px;
+    color: black;
+    text-decoration: none;
+    
+}
+
+.separator-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  position: relative;
+  margin: 3rem 0; /* spazio sopra e sotto */
+  margin-top: 120px;
+  margin-bottom: 80px ;
+}
+
+.separator-line {
+  flex: 1;
+  height: 2px;
+  background-color: #806000; /* oro */
+}
+
+.separator-image {
+  height: 40px; /* dimensione icona */
+  width: auto;
+  background-color: #fff; /* sfondo bianco per “tagliare” la linea sotto */
+  padding: 0 10px; /* spazio ai lati */
+  z-index: 1; /* mette l’immagine sopra la linea */
+  
+}
+
+.separator{
+    border: none;
+    height: 2px;
+    background-color: #806000;
+    width: 100%;
+    margin: 0;
+    margin-top: 8rem;
+
+}
+
+.section-laceliachia {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    width: 100%;
+    position: relative;
+    font-family: "Nunito", sans-serif;
+    margin : 3rem 1;
+    
+    }
+
+.section-laceliachia .gold {
+    color:#806000;
+    display: inline-block;
+    padding:0;
+    font-size: 22px;
+    width: 280px;
+    max-width: 100%;
+    text-align: right;
+  margin-left: auto;
+}
+
+.celiachia.content{
+  width: 100%;
+}
+
+
+  
+.celiachia-content p {
+  flex: 1;
+  max-width: 60%; /* occupa la parte sinistra */
+  font-family: "Nunito", sans-serif;
+  font-size: 22px;
+  line-height: 1.6;
+  margin: 0;
+  
+    
+    
+  }
+  
+.color-gold{
+  flex-shrink: 0; /* evita che venga compresso */
+  font-family: "Abhaya Libre", serif;
+  font-size: 22px;
+  color: #806000;
+  margin: 0 auto;
+  margin-left: 20px;
+  }
+  
+.text-destra{
+    display: flex;
+    flex-direction: column;
+    
+    margin-left: auto; /* sposta tutto a destra */
+    max-width: 700px; /* larghezza massima */
+    font-family: "Abhaya Libre", serif;
+    font-size: 30px;
+    margin-top:80px;
+    text-indent: 70px;
+  }
+
+  .text-percentuale {
+    font-family: "Nunito", sans-serif;;
+    margin-top: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 43.75rem;
+    font-size: 20px
+    }
+
+.image-container-celiachia {
+    padding-top: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    
+    margin-left: auto;
+    justify-content: flex-end;
+    width:100%;
+    box-sizing: border-box;
+    margin-bottom: 80px;
+    
+}
+
+.image-f{
+  width: 330px;
+  height: 400px;
+  gap: 40px;
+  margin-right: 50px;
+}
+.image-g{
+  width: 330px;
+  height: 400px;}
+
+
+
+.image-centro{
+    text-align: center;
+    margin-top: 80px;
+    max-width: 500px; 
+    margin: 0 auto;    /* centra il contenitore */
+    margin-top: 80px;
+    margin-bottom: 80px;
+
+}
+
+.image-centro img {
+  width: 100%;
+  height: auto;
+}
+
+ul {
+    list-style: disc;
+    margin-top: 20px;
+    margin-left: 12px;
+    font-family: "Nunito", sans-serif;
+    font-size: 20px;
+    max-width: 700px;
+}
+
+@media screen and (max-width: 1024px) {
+
+  .titolo-celiachia{
+    font-size: 27px;
+  }
+
+  .container-bottom {
+    font-size: 23px;
+  }
+
+
+  .container-celiachia {
+    padding: 80px;
+    max-width: 1300px;
+    margin: 0 auto;
+    width: 100%;
+    box-sizing: border-box;
+    
+  } 
+  
+  .section-laceliachia {
+    display: flex;
+    flex-direction: column;
+    max-width: 800px;
+    margin: 0 ;
+  }
+
+  .hamburger {
+    display: flex;
+    position: absolute;
+    top: 20px;
+    right: 70px;
+    
+
+  }
+
+  nav {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: white;
+    display: none;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+    width: 200px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    z-index: 1000;
+  }
+
+  nav.active {
+    display: flex;
+  }
+
+
+  nav {
+    justify-content: flex-start;
+    gap: 1rem;
+  }
+
+  /* Testo centrato */
+  .text-destra {
+    margin: o auto;
+    text-align: center;
+    text-indent: 70px;
+    text-align: left;
+    font-size: 24px;
+    padding: 0;
+  }
+
+  /* Bottoni al centro in orizzontale */
+  .container-bottom {
+    justify-content: center;
+    flex-wrap: wrap;
+    float: none;
+    margin: 20px auto 0 auto;
+  }
+
+  
+
+  .text-destra {
+    margin-top:50px;
+  }
+
+  .text-li {
+       
+    margin: 0 auto;
+  }
+
+  
+  .bottom {
+    margin: 5px 10px;
+    text-align: center;
+  }
+
+  /* Immagini se presenti */
+  .image-container-celiachia {
+    padding-top: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-left: auto;
+    justify-content: flex-end
+    
+  }
+
+  .image-f{
+    width: 200px;
+    height: 250px;
+    gap: 40px;
+    margin-right: 50px;
+  }
+  .image-g{
+    width: 200px;
+    height: 250px;
+    
+  }
+
+  .image-d{
+    width: 600px;
+    height: auto;
+    
+
+  }
+
+   
+
+  /* Titoli centrati */
+  .titolo-celiachia,
+  .text-titolo .titolo-m {
+    text-align: center;
+  }
+
+  .image-centro{
+    width: 100%;
+    margin-top: 3rem;
+
+  }
+
+  .separator{
+    margin-bottom: 40px;
+  }
+
+  footer{
+    margin-top: 60px;
+  }
+
+  .section-laceliachia{
+    margin-top: 4rem;
+  }
+
+}
+@media (max-width: 768px) {
+
+  .container-celiachia {
+    padding: 60px;
+  }
+  .image-d{
+    width: 300px;
+    height: auto;
+    
+
+  }
+
+  .text-destra{
+    font-size: 22px;
+    max-width: 60%;
+    text-align: right;
+}
+}
+
+
+  @media (max-width: 425px) {
+
+    header{
+      margin-bottom: 40px;
+    }
+
+    .separator-container{
+      margin-top: 40px;
+      margin-bottom: 50px;
+    }
+
+    .container-celiachia {
+      padding: 20px;
+    }
+  
+    /* Titoli centrati */
+    .titolo-celiachia,
+    .text-titolo .titolo-m {
+      text-align: center;
+      font-size: 16px;
+    }
+
+    .text-percentuale{
+      font-size: 16px;
+      margin-top: 10px;
+      margin-bottom: 30px;
+    }
+
+    .text-.destra .text-left{
+      margin-top: 20px;
+    }
+  
+    /* Bottoni al centro e più piccoli */
+    .container-bottom {
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 0px auto 0 auto;
+      font-size: 16px;
+    }
+  
+    .bottom {
+      margin: 5px 10px;
+      text-align: center;
+    }
+
+    .celiachia-content {
+      margin-bottom: 40px;
+    }
+  
+    /* Testo principale centrato e occupa tutta la larghezza */
+    .celiachia-content p,
+    .text-left,
+    .text-destra {
+      max-width: 100%;
+      text-align: center;
+      font-size: 16px;
+      margin: 0 auto 1rem auto;
+      text-indent: 0;
+    }
+  
+    /* Gold text al centro */
+    .section-laceliachia .gold {
+      font-size: 16px;
+      text-align: center;
+      display: block;
+      margin: 0 auto 1rem auto;
+    }
+  
+    /* Immagini al centro */
+    .image-container-celiachia {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      margin: 2rem auto;
+      width: 100%;
+      padding: 0;
+      margin-top: 80px;
+    }
+  
+    .image-f,
+    .image-g, img {
+      width: 50%;
+      max-width: 150px; /* o 90% se vuoi più fluido */
+      height: auto;
+      margin: 0 auto;}
+
+      .image-g{
+        margin-left: 15px;
+      }
+
+      .image-d,
+    .image-centro img {
+
+      width: 100%;
+      max-width: 250px;
+      height: auto;
+     
+    
+    }
+
+      
+      
+  
+    /* Separator più compatto */
+    .separator,
+    .separator-line {
+      margin-top: 40px;
+      margin-bottom: 40px;
+    }
+  
+    
+    ul {
+      font-size: 16px;
+      margin-left: 20px;
+      max-width: 100%;
+      padding: 0;
+    }
+  
+    footer {
+      margin-top: 40px;
+      text-align: center;
+    }
+  }
+  
+
+
+
+
+  /* fine pagina */
+
+  /* INIZIO PAGINA CHI SIAMO*/
+
+
+  .section-laceliachia-chisiamo {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    width: 100%;
+    position: relative;
+    font-family: "Nunito", sans-serif;
+    margin : 2rem 1;
+    margin-top: 80px;
+    }
+
+    
+
+.section-laceliachia-chisiamo .gold {
+    color:#806000;
+    width: 110px;
+    max-width: 100%;
+    
+} 
+
+  .celiachia-hero-chi  {
+    max-width: 100%;
+    margin-top: 80px;
+}
+  .text-destra-chi {
+    display: flex;
+    flex-direction: column;
+    margin-left: auto; 
+    max-width: 700px; 
+    font-family: "Abhaya Libre", serif;
+    font-size: 24px;
+    margin-top:80px;
+    text-indent: 70px;
+  }
+
+  .image-container-chi {
+    padding-top: 100px;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    
+  }
+
+.image-container-chi .img-e{
+    gap: 40px;
+}
+
+.celiachia-content-chi h1{
+    font-size: 20px;
+    line-height: 1.6;
+    color: #333;
+    margin: 0;
+    max-width: 700px;
+    font-family: "Abhaya Libre", serif;
+}
+
+.Luoghi{
+    margin-top: 40px;
+
+}
+
+@media screen and (max-width: 1024px) {
+
+  .section-laceliachia-chisiamo {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    position: relative;
+    font-family: "Nunito", sans-serif;
+    margin : 3rem 1;
+    margin-top: 80px;
+    }
+
+.section-laceliachia-chisiamo .gold {
+    color:#806000;
+    margin-bottom: 80px;
+
+} 
+.celiachia-content{
+  margin-bottom: 60px;
+}
+  .text-destra-chi {
+    
+    margin: 0 auto;
+    margin-top: 30px;
+    
+    }
+
+   .text-left{
+    text-align: center;
+   } 
+
+
+   .image-container-chi {
+    padding-top: 40px;
+    display: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-left: auto;
+    justify-content: flex-end;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 40px;
+    
+  }
+
+  .image-e{
+    width: 200px;
+    height: 250px;
+    gap: 40px;
+  
+  }
+  .image-l{
+    width: 200px;
+    height: 250px;
+    
+  }
+
+  
+    
+} 
+
+
+@media (max-width: 425px) {
+
+  .titolo-celiachia{
+    margin-bottom: 10px;
+  }
+   .image-container-chi {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin: 2rem auto;
+  width: 100%;
+  padding: 0;
+  margin-top: 80px;
+}
+
+.image-e{
+  width: 200px;
+  height: 250px;
+  gap: 40px;
+  
+
+
+}
+
+.hamburger span {
+  width: 20px;  
+  height: 2.5px; 
+}
+  
+ 
+
+
+
+
+
+  
+     
+
+/*  FINE PAGINA CHI SIAM */
+
+
+
+
+
+  
+
+}
